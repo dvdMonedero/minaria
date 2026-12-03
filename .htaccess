@@ -1,0 +1,4 @@
+# DOS Web - proteccion de archivos internos
+Options -Indexes
+RewriteEngine On
+RewriteRule ^(config|includes|sql)/ - [F,L]

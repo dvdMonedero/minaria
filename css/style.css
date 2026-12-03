@@ -1,0 +1,14 @@
+/* Global monochrome DOS rules: deliberately minimal and restrictive. */
+*{box-sizing:border-box!important;border:0!important;border-radius:0!important;box-shadow:none!important;text-decoration:none!important;text-decoration-line:none!important;outline:0!important}
+html,body{margin:0!important;padding:0!important;width:100%;height:100%;background:#000!important;color:#fff!important;font-family:Consolas,"Courier New",monospace!important;font-size:16px!important;font-weight:400!important;line-height:1.35!important}
+body{overflow:hidden!important}
+#terminal{height:100vh;width:100vw;background:#000!important;color:#fff!important;padding:16px;display:flex;flex-direction:column;overflow-x:hidden;overflow-y:auto;white-space:pre-wrap;word-break:break-word}
+#screen{flex:0 0 auto;white-space:pre-wrap;word-break:break-word;color:#fff!important;background:#000!important}
+#screen>div{min-height:1.35em}
+#input-line{flex:0 0 auto;display:flex;align-items:baseline;gap:0;white-space:pre;min-height:1.35em;padding-bottom:16px;color:#fff!important;background:#000!important}
+#prompt{white-space:pre;color:#fff!important;background:#000!important}
+#command{flex:1;min-width:0;background:#000!important;color:#fff!important;font:inherit!important;line-height:inherit!important;caret-color:#fff!important;padding:0!important;margin:0!important;appearance:none!important}
+#command::placeholder{color:#fff!important}
+#command:focus{outline:none!important}
+/* Ensure all possible inserted HTML inherits the DOS monochrome presentation. */
+#terminal *{font-family:Consolas,"Courier New",monospace!important;font-size:16px!important;font-weight:400!important;color:#fff!important;background-color:#000!important;border:0!important;text-decoration:none!important;box-shadow:none!important;outline:0!important}
